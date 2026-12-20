@@ -1,0 +1,49 @@
+name: Publish reviewed STEMularity maps
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Verify and extract the public release
+        env:
+          RELEASE: 7ea1e16e889ba7f34491926112e4a4354bb11162
+          TREE: 9d6154c6997ef4c89d9842feb0eed5efdf0c65e6
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch --no-tags --depth=1 https://github.com/gearashi/STEMularity.git "$RELEASE"
+          test "$(git -C source rev-parse FETCH_HEAD)" = "$RELEASE"
+          test "$(git -C source rev-parse 'FETCH_HEAD^{tree}')" = "$TREE"
+          mkdir site
+          git -C source archive "$RELEASE" | tar -x -C site
+          test -s site/index.html
+          test -s site/opengoat.json.gz
+          test "$(find site -type f | wc -l)" = 799
+          (cd site && echo 'dd9d85af23a24b9be4bd5c0ce2ae40f74d38dbe33361471e5d13290d3518c474  maps-update-v1.json' | sha256sum -c -)
+      - name: Upload checked website
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+          include-hidden-files: true
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
