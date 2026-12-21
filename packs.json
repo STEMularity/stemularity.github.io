@@ -1,0 +1,175 @@
+{
+  "es": {
+    "model": [
+      "main-workspace/translations-models/50fbae09-5219-4393-ad75-28b23f44a17d.bin",
+      17140755,
+      "fa7460037a3163e03fe1d23602f964bff2331da6ee813637e092ddf37156ef53"
+    ],
+    "lex": [
+      "main-workspace/translations-models/d2d8de5b-b41e-4eb0-b978-dd48725e3e77.bin",
+      3347104,
+      "3a113d713dec3cf1d12bba5b138ae616e28bba4bbc7fe7fd39ba145e26b86d7f"
+    ],
+    "vocab": [
+      "main-workspace/translations-models/e9c774ba-69ff-4951-8783-895aeeb05439.spm",
+      825463,
+      "909b1eea1face0d7f90a474fe29a8c0fef8d104b6e41e65616f864c964ba8845"
+    ]
+  },
+  "fr": {
+    "vocab": [
+      "main-workspace/translations-models/808114a9-eff2-47c3-a981-b7119105c40c.spm",
+      831382,
+      "4c84b95b62c930f0791466d73eb996841eef474c96d0c2f0e6c6d80640f2005a"
+    ],
+    "lex": [
+      "main-workspace/translations-models/7178ceaa-3ae6-49cb-a7f0-a72bdded2d9b.bin",
+      7886500,
+      "38fb44bad1fd5f1e6bfdcf15cc8baa09d61aad2a4f9c587914e24e7b5c25c32c"
+    ],
+    "model": [
+      "main-workspace/translations-models/762a23ff-317e-4f0d-95ff-e9d95674a521.bin",
+      17140961,
+      "0678019c4d74c8c81d2de17e3e58d3aba5f5eb48f5595d9240c17f69d30461de"
+    ]
+  },
+  "pt": {
+    "lex": [
+      "main-workspace/translations-models/be3a2e24-b12e-4c0e-b07a-c7b0ba6ab421.bin",
+      4345620,
+      "dd0e64865277f0a1cf15a26a5b50e9e0570235afd8dab7c5e0249ad7057531d6"
+    ],
+    "vocab": [
+      "main-workspace/translations-models/745bff57-f929-41d9-8f0f-913513cfd334.spm",
+      817234,
+      "2326a27577b5ffa0b822c55fe850986961728097521de35fcc186f7d6dce72d4"
+    ],
+    "model": [
+      "main-workspace/translations-models/b268bf87-94b6-4893-9da1-c4e75284ace7.bin",
+      17140899,
+      "8fb05a27509bea3f67d2f59506485584d5cdbdcafa82b251576c27e91bd7011e"
+    ]
+  },
+  "zh": {
+    "model": [
+      "main-workspace/translations-models/a7ff7d5e-e67e-406c-a34b-a7edea35b10e.bin",
+      43849787,
+      "4e5accc141373565ddc8fa1565bceaa8d0c3482a82cab8131c719ebcc6c2157c"
+    ],
+    "srcvocab": [
+      "main-workspace/translations-models/ea98c52c-58dc-45d5-af23-38f2b029d020.spm",
+      806952,
+      "bd9b65504acc6d9726dd281f7defc2adb7c2c22d0688fe2f84697de25197c8c5"
+    ],
+    "trgvocab": [
+      "main-workspace/translations-models/bddbda68-d4d2-4317-a0a1-119caa47525e.spm",
+      772004,
+      "aded6993c36e440284d11cec3f6b8aef9c0e43188a772d80be342a713adf223d"
+    ],
+    "lex": [
+      "main-workspace/translations-models/da8fccc0-31df-4665-9703-96d36606e019.bin",
+      6506248,
+      "4a5e5827788060f1d718a8132b69440929387514a045796e9b77f935db68c055"
+    ]
+  },
+  "zh-Hant": {
+    "trgvocab": [
+      "main-workspace/translations-models/20260522194157--52f509a0-ac8b-48bf-ba9f-0c61a064a00a--85418cc0-208e-440b-ac6f-c56d242ca430.spm",
+      751671,
+      "22b91a4436d70b91ab8777c677252ab5fae2bc284d71f977df5206c110e3444c"
+    ],
+    "model": [
+      "main-workspace/translations-models/20260522194155--76d2a34e-7ef2-4829-ac1a-a1319b852dc5--72be7771-db83-4218-bec5-44f021cbf00b.bin",
+      43849787,
+      "559ab90d723a58c1f1e2ab7cc12137bc667af5ba3e325e3eb30b5cdc930db520"
+    ],
+    "srcvocab": [
+      "main-workspace/translations-models/20260522194144--b93467f8-2c0b-43f4-a662-19cae5c7f899--ae44a945-6ed0-44d2-88ac-d4b9c25f6c3a.spm",
+      803694,
+      "2266df70492162a249ab1c0154f929bd6098b246544c666c1a0d5a24dde7d2ea"
+    ],
+    "lex": [
+      "main-workspace/translations-models/20260522194159--13a8d548-8d6a-46f6-ab8d-ea19098b7fe8--6cf4bdcb-dbe5-4e2d-af40-a02b440fdcc9.bin",
+      4057188,
+      "d891404d1436a7334df12539fe30a26f9e9f2b80bd42fdb8b5f8849e8a1e942b"
+    ]
+  },
+  "ja": {
+    "srcvocab": [
+      "main-workspace/translations-models/cdea5422-fe0d-4941-a653-ca090423e8f8.spm",
+      796275,
+      "970c98d174fc01e0339fbabbf45af36a4be3f26f819ec1a5ea1189f71e091889"
+    ],
+    "model": [
+      "main-workspace/translations-models/4e19636e-4644-4072-8a05-9ef695d4a3ae.bin",
+      43849787,
+      "59ae659f9bb63e4f81f474fe3c03d3f4499434b5f9e779fab7c12a45f31fd562"
+    ],
+    "trgvocab": [
+      "main-workspace/translations-models/5c1a663f-5736-4100-b681-c6737fe79cb5.spm",
+      827144,
+      "3b3d9f8f3a034d98d0a476f1794fa79c01e4e98a967ceb6777a66ba2d03ec1e1"
+    ],
+    "lex": [
+      "main-workspace/translations-models/87258444-8fac-4d3c-a175-9275e9d10ffa.bin",
+      4128360,
+      "edfb7eb47b98a2689b804ab3614c31b24f1257aa54b1154da3d85e1ae8152d9f"
+    ]
+  },
+  "ar": {
+    "vocab": [
+      "main-workspace/translations-models/793d9667-7929-4375-855d-96bbed2f113d.spm",
+      863591,
+      "8d93c54aa5e2044c416ec680b5ff9af0227bd698521666e8b1a1ea1b041fbae8"
+    ],
+    "lex": [
+      "main-workspace/translations-models/d821aec4-485b-4747-b643-6e63cda5117d.bin",
+      3139692,
+      "2b7194817c5dd9225ca90c0d908cc92e1d6d1f45625781a5feb037ac568d6a61"
+    ],
+    "model": [
+      "main-workspace/translations-models/e282aa49-a77e-466e-b1b7-f98f34a9ea58.bin",
+      31561787,
+      "ae659d7045fc2e5d6ba50583586a5d94ee4358d92c019847e37b57a0e627faa8"
+    ]
+  },
+  "ko": {
+    "trgvocab": [
+      "main-workspace/translations-models/bef3bc40-bc91-4739-981d-c82a9d22fd31.spm",
+      815353,
+      "2ece21b28dd7022d36127d17423a74dabf544787dfc1cf614f7b565f93a4a1d3"
+    ],
+    "lex": [
+      "main-workspace/translations-models/85738400-bea4-4284-ba4c-e47e465f5331.bin",
+      6449612,
+      "96efba97d4bb93ab362e5569bea0f115184d2f68d63b67305ee663c18e32fbeb"
+    ],
+    "srcvocab": [
+      "main-workspace/translations-models/3d9dfbda-cd4f-445e-a69b-19e21e071385.spm",
+      791280,
+      "8d4e3141868efd410eb86c2b60d41aa6bc6b46e4c4b2c0b85e3792493c69d802"
+    ],
+    "model": [
+      "main-workspace/translations-models/29e88605-8576-4a8e-be94-a5ebb4a738f7.bin",
+      43849787,
+      "ffe5ef2ce3f2e944055e35310bab186f6a70d533a0ee4394adf716a0e383afbb"
+    ]
+  },
+  "he": {
+    "vocab": [
+      "main-workspace/translations-models/bf209be5-23fb-476e-91dc-ad902de664a1.spm",
+      845017,
+      "672b334afa84011200fdaee02c2fc7810910c35ae9ea7619be073c851703ce9e"
+    ],
+    "model": [
+      "main-workspace/translations-models/507ad0e2-1a10-419f-867c-04bb09c4566b.bin",
+      17141051,
+      "e37ac6e6f131704c85deb94a657aa20afbb44db2879f44aec9c33a34f4467587"
+    ],
+    "lex": [
+      "main-workspace/translations-models/31eb1832-fdd0-41f2-91f6-355866dd4232.bin",
+      3066048,
+      "8795f4c5e19b4a196c9ed394c275a28a09e5ddbbf47ae16faa4446bf2b8bc7d9"
+    ]
+  }
+}
