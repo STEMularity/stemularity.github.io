@@ -15,8 +15,8 @@ jobs:
     steps:
       - name: Verify and extract the public release
         env:
-          RELEASE: 7ea1e16e889ba7f34491926112e4a4354bb11162
-          TREE: 9d6154c6997ef4c89d9842feb0eed5efdf0c65e6
+          RELEASE: 0159f9d65705c022a98e8add217c0b4137db5afb
+          TREE: dc19f4b7734af9d871c7956e3c1f0151500cedc5
         run: |
           set -euo pipefail
           git init -q source
