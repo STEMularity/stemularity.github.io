@@ -15,8 +15,8 @@ jobs:
     steps:
       - name: Verify and extract the public release
         env:
-          RELEASE: 9700e712ff1d2eb8a07b76ae0ab0430aa6f26b62
-          TREE: 44d2fb8922a375d4b2e9a451c0a9466b28a14586
+          RELEASE: 9ed0f5486d55bd03a75d7c5c85d4d3a4866e4969
+          TREE: f5e9564504d7a59ad18ba4208792a81452a6f441
         run: |
           set -euo pipefail
           git init -q source
@@ -27,8 +27,8 @@ jobs:
           git -C source archive "$RELEASE" | tar -x -C site
           test -s site/index.html
           test -s site/opengoat.json.gz
-          test "$(find site -type f | wc -l)" = 813
-          (cd site && echo 'bbb500d0378355d94148dd97d73b99de1ff5b5cf3e9c54e793ca697824a15b8e  media/stemularity-walkthrough.mp4' | sha256sum -c -)
+          test "$(find site -type f | wc -l)" = 815
+          (cd site && echo '1761dd9da3e44e51bf32d33abbfd2e2d636b53170184fd3aa4662225e5b12866  media/stemularity-walkthrough.mp4' | sha256sum -c -)
           (cd site && echo 'a9ae282232c78d7576b153e39180ac97eaba15ef098c117df6b6c428fc5ed5f6  maps-update-v1.json' | sha256sum -c -)
           git init -q models
           git -C models fetch --no-tags --depth=1 https://github.com/STEMularity/stemularity.github.io.git "$GITHUB_SHA"
@@ -40,7 +40,7 @@ jobs:
           echo '9193d518e5df605bba0ba2988d4c45a29585405619582ecf138d70bbeabef5c0  packs.json' | sha256sum -c -
           python3 -I -B fetch_packs.py site/translate/models
           test "$(find site/translate/models -type f | wc -l)" = 31
-          test "$(find site -type f | wc -l)" = 844
+          test "$(find site -type f | wc -l)" = 846
       - name: Upload checked website
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
