@@ -15,8 +15,8 @@ jobs:
     steps:
       - name: Verify and extract the public release
         env:
-          RELEASE: 58e24f9d312857b196f366edfdcaeccb4e3ac061
-          TREE: 2152f5121bf2a316620301d14d148b9aac96079f
+          RELEASE: 61a7eec8df10ebf917a9bb569d7a2fa23b72b78a
+          TREE: 449a03fc3ffb6939b5d69d91cbb54e327d64ddc1
         run: |
           set -euo pipefail
           git init -q source
@@ -27,7 +27,7 @@ jobs:
           git -C source archive "$RELEASE" | tar -x -C site
           test -s site/index.html
           test -s site/opengoat.json.gz
-          test "$(find site -type f | wc -l)" = 830
+          test "$(find site -type f | wc -l)" = 832
           (cd site && echo '3f9c204e33b376b058a3a8b07bcb954aee682f7525c991c883e3e6cac9d72d87  media/stemularity-walkthrough.mp4' | sha256sum -c -)
           (cd site && echo '04034424a3119ef64c6605266c9ce947ccd21d798d347da74b2ae622321c2ce7  maps-update-v1.json' | sha256sum -c -)
           git init -q models
@@ -40,7 +40,7 @@ jobs:
           echo '9193d518e5df605bba0ba2988d4c45a29585405619582ecf138d70bbeabef5c0  packs.json' | sha256sum -c -
           python3 -I -B fetch_packs.py site/translate/models
           test "$(find site/translate/models -type f | wc -l)" = 31
-          test "$(find site -type f | wc -l)" = 861
+          test "$(find site -type f | wc -l)" = 863
       - name: Upload checked website
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
