@@ -15,8 +15,8 @@ jobs:
     steps:
       - name: Verify and extract the public release
         env:
-          RELEASE: 61a7eec8df10ebf917a9bb569d7a2fa23b72b78a
-          TREE: 449a03fc3ffb6939b5d69d91cbb54e327d64ddc1
+          RELEASE: 7102314bef030c2c42881e04c80fe6124a56f862
+          TREE: 86a44efe8bba78313fe762daa84c110d87b6178a
         run: |
           set -euo pipefail
           git init -q source
@@ -29,7 +29,7 @@ jobs:
           test -s site/opengoat.json.gz
           test "$(find site -type f | wc -l)" = 832
           (cd site && echo '3f9c204e33b376b058a3a8b07bcb954aee682f7525c991c883e3e6cac9d72d87  media/stemularity-walkthrough.mp4' | sha256sum -c -)
-          (cd site && echo '04034424a3119ef64c6605266c9ce947ccd21d798d347da74b2ae622321c2ce7  maps-update-v1.json' | sha256sum -c -)
+          (cd site && echo 'a4b19b1760080200af9fa6c742a6ceb5fb55fdbf2d36ae4c8cc56eb93561114e  maps-update-v1.json' | sha256sum -c -)
           git init -q models
           git -C models fetch --no-tags --depth=1 https://github.com/STEMularity/stemularity.github.io.git "$GITHUB_SHA"
           test "$(git -C models rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
